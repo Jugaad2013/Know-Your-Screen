@@ -1,0 +1,56 @@
+body{
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin:0;
+    padding: 0;
+    background: #f4f4f4;
+    color: #333;
+    text-align: center;
+}
+header{
+    background-color: #0a66c2;
+    color: white;
+    padding: 30px 10px;
+    border: 2px solid black;
+}
+main{
+    padding: 20px;
+}
+.breakpoints ul{
+    list-style: none;
+    padding: 0;
+}
+.breakpoints li{
+    background: #fff;
+    margin: 10px auto;
+    padding: 10px;
+    border-radius: 8px;
+    width: 80%;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+body.mobile{
+    background-color: white;
+}
+body.tablet{
+    background-color: white;
+}
+body.small{
+    background-color: white;
+}
+body.desktop{
+    background-color: white;
+}
+body.large{
+    background-color: white;
+}
+body.desktop{
+    background-color: white;
+}
+body.large{
+    background-color: white;
+}
+footer{
+    background: #0a66c2;
+    color: white;
+    padding: 10px;
+}
